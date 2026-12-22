@@ -28,20 +28,17 @@ Download the latest AvaProxy binaries from:
 
 https://github.com/avashield/AvaProxy/releases
 
-**[AvaProxy Client](https://github.com/avashield/AvaProxy/releases)** is avaiable to everyone:
+**[AvaProxy Client](https://github.com/avashield/AvaProxy/releases)** is available to everyone:
 
-| [Android](https://play.google.com/store/apps/details?id=com.avashield.avaproxy.client) | Windows x64 | 
-|----------|---------|
+Available for [Android](https://play.google.com/store/apps/details?id=com.avashield.avaproxy.client) and Windows x64. Get the Windows app from the [releases page](https://github.com/avashield/AvaProxy/releases).
 
 **[AvaProxy Server](https://github.com/avashield/AvaProxy/releases)** for VPS/Dedicated servers
 
-| Any OS (x86/x64/ARM64) | Windows x64 | Linux x64/Arm64 |
-|----------|---------|---------|
+Available for Any OS (x86/x64/ARM64), Windows x64 and Linux x64/Arm64. Get it from the [releases page](https://github.com/avashield/AvaProxy/releases).
 
 **[AvaProxy Server Hosted](https://github.com/avashield/AvaProxy/releases)** for hosting services
 
-| Any OS (x86/x64/ARM64) | Windows x64 | Linux x64/Arm64 |
-|----------|---------|---------|
+Available for Any OS (x86/x64/ARM64), Windows x64 and Linux x64/Arm64. Get it from the [releases page](https://github.com/avashield/AvaProxy/releases).
 
 ---
 
@@ -63,7 +60,7 @@ This allows the system to start small and scale as needed without changing the c
 | Platform | Arch |
 |----------|---------|
 |  Android  | Portable | 
-|  Windows  | Portable x86/x64 |
+|  Windows  | x86/x64 |
 
 **Dedicated Server**
 
